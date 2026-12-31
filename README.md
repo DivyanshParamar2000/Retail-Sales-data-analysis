@@ -1,55 +1,95 @@
-# Retail Sales Performance Analysis
+# Retail Sales Data Analysis
+
+An end-to-end retail sales analytics project using **Microsoft Excel, MySQL and Python** to analyze sales performance, profitability, product contribution and regional trends.
 
 ## Project Overview
-An end-to-end retail sales analytics portfolio project using Excel, MySQL and Python. The objective is to analyse sales performance, profitability, product trends and regional performance.
 
-## Dataset
-- 500 records
-- 10 columns
-- Synthetic retail sales dataset created for learning and portfolio demonstration.
+This project analyzes a retail sales dataset containing 500 records across multiple regions and product categories.
+
+The objective is to transform raw sales data into meaningful business insights and demonstrate practical data analytics skills.
 
 ## Tools & Technologies
-- Microsoft Excel
-- MySQL 8.0
-- Python 3.13
-- Pandas
-- Matplotlib
+
+- Microsoft Excel – Data analysis, Pivot Tables and Dashboard
+- MySQL – SQL queries and business analysis
+- Python – Pandas and Matplotlib
+- GitHub – Project documentation and portfolio
+
+## Dataset Information
+
+- Total Records: 500
+- Total Columns: 10
+- Regions: 5
+- Product Categories: 4
+- Key Fields: Order ID, Order Date, Region, Product, Category, Quantity, Unit Price, Unit Cost, Revenue and Profit.
+
+Note: This project uses a sample/synthetic dataset for learning and portfolio demonstration.
 
 ## Key Performance Indicators
-| Metric | Value |
+
+| KPI | Result |
 |---|---:|
-| Total Revenue | ₹13,369,094.50 |
-| Total Profit | ₹3,121,624.50 |
-| Total Orders / Records | 500 |
+| Total Revenue | ₹1,33,69,094.50 |
+| Total Profit | ₹31,21,624.50 |
+| Total Orders | 500 |
 | Total Units Sold | 1,478 |
 | Overall Profit Margin | 23.35% |
 
+## Analysis Performed
+
+### Excel
+- Data cleaning and validation
+- KPI calculations
+- Category-wise revenue analysis
+- Region-wise revenue analysis
+- Product-wise revenue analysis
+- Interactive-style sales dashboard
+
+### SQL
+- Revenue and profit calculations
+- Region-wise and category-wise analysis
+- Product performance analysis
+- Monthly sales and profit trends
+- Profit margin calculations
+- JOIN operations
+- Subqueries, CTEs and window functions
+- Revenue contribution analysis
+
+### Python
+- Data loading using Pandas
+- Dataset inspection and validation
+- Descriptive statistics
+- Revenue and profit calculations
+- Product-wise performance analysis
+- Monthly sales trend analysis
+- Data visualization using Matplotlib
+
 ## Key Business Insights
-1. Electronics is the highest-revenue category.
-2. Laptop is the top revenue-generating product.
+
+1. Electronics is the highest revenue-generating category.
+2. Laptop is the top-performing product by revenue.
 3. Smartphone is the second-highest revenue-generating product.
-4. West is the highest-revenue region.
-5. February 2025 recorded the highest monthly revenue.
-
-## Project Work
-- Excel: Data review, PivotTables, KPI summary and dashboard.
-- SQL: Aggregations, joins, subqueries, CTEs, ranking and business analysis.
-- Python: Data inspection, descriptive statistics, profitability calculations and correlation analysis.
-
-## Business Recommendations
-- Focus on high-performing Electronics products.
-- Monitor regional sales performance.
-- Use monthly trends for inventory planning.
-- Track profit margins along with revenue.
+4. West and South are among the leading regions in sales.
+5. February recorded the highest monthly revenue in the analyzed dataset.
+6. Overall profit margin is approximately 23.35%.
 
 ## Project Files
-- `Retail_Sales_Analytics.xlsx` – Excel dashboard and analysis.
-- `retail_sales_analytics.csv` – Synthetic dataset.
-- `retail_sales_python_output.csv` – Python output.
-- `sales_analysis_queries.sql` – SQL queries.
-- `Retail_Sales_Performance_Analysis_Report.docx` – Project documentation.
 
-## Conclusion
-This project demonstrates practical skills in data cleaning, data analysis, SQL querying, Excel dashboarding and Python-based business analytics.
+| File | Description |
+|---|---|
+| Retail_Sales_Analytics.xlsx | Excel analysis and dashboard |
+| Retail_Sales_Analysis.sql | SQL analysis queries |
+| retail_sales_analytics.csv | Original dataset |
+| retail_sales_python_output.csv | Python analysis output |
 
-**Note:** This is an independent portfolio project using synthetic data. The regional manager targets used in SQL practice are illustrative, not actual company information.
+## Project Objective
+
+The purpose of this project is to demonstrate practical skills in data cleaning, exploratory data analysis, SQL querying, dashboard creation and business insight generation.
+
+## Author
+
+**Divyansh Parmar**
+
+MBA – Business Analytics & Information Technology
+
+Skills: Excel | SQL | Python | Data Analysis | Business Analytics
